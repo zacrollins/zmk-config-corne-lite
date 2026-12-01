@@ -7,15 +7,36 @@
 // #define YSPCN    LA(DOT)            //Yabai Space Next
 // #define MCN      LC(LA(RIGHT))      //Mission Control Next Space
 // #define MCP      LC(LA(LEFT))       //Mission Control Previous Space
-#define TABN     LS(LG(RBKT))       //Tab next
-#define TABP     LS(LG(LBKT))       //Tab previous
-#define BACK     LG(LBKT)           //Back
-#define FWD      LG(RBKT)           //Forward
 
-// Shortcuts
-#define SCRN     LG(LS(N4))         //Screen Shot (save)
-#define SCRNC    LC(LG(LS(N4)))     //Screen Shot (save to clipboard)
-#define MUTE     LG(LS(M))          //Mute
+// mac
+//#define TABN     LS(LG(RBKT))       //Tab next
+//#define TABP     LS(LG(LBKT))       //Tab previous
+//#define BACK     LG(LBKT)           //Back
+//#define FWD      LG(RBKT)           //Forward
+//#define SCRN     LG(LS(N4))         //Screen Shot (save)
+//#define SCRNC    LC(LG(LS(N4)))     //Screen Shot (save to clipboard)
+//#define MUTE     LG(LS(M))          //Mute
+//#define COPY     RG(C)              //Copy
+//#define CUT      RG(X)              //Cut
+//#define PASTE    RG(V)              //Paste
+//#define UNDO     RG(Z)              //Undo
+//#define QUIT     RG(Q)              //Quit
+//#define CLOSE    RG(W)              //Close
+
+// win
+#define TABN     LC(TAB)             //Tab next
+#define TABP     LS(LC(TAB))         //Tab previous
+#define BACK     LA(BACKSPACE)       //Back
+#define FWD      LS(LA(BACKSPACE))   //Forward
+#define SCRN     RG(RS(S))           //Snipping tool
+#define SCRNC    RA(PRINTSCREEN)     //Window Screen Shot
+#define MUTE     RG(RA(K))           //Mute
+#define COPY     RC(C)               //Copy
+#define CUT      RC(X)               //Cut
+#define PASTE    RC(V)               //Paste
+#define UNDO     RC(Z)               //Undo
+#define QUIT     RA(F4)              //Quit
+#define CLOSE    RC(W)              //Close
 
 // HYPER and MEH
 #define HYPER    LC(LA(LGUI))       //Hyper
